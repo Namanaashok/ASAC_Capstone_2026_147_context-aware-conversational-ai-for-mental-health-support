@@ -1,0 +1,6 @@
+streamlit
+langchain
+langchain-community
+transformers
+torch
+tf-keras
